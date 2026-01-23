@@ -1,0 +1,30 @@
+{
+    "type": "forge:ore_shaped",
+    
+    "pattern":
+    [
+        " RR",
+        " R ",
+        " P "
+    ],
+    
+    "key":
+    {
+        "R":
+        {
+        	"type": "forge:ore_dict",
+  		    "ore": "ingotIron"
+        },
+		"P":
+        {
+        	"type": "forge:ore_dict",
+  		    "ore": "blockIron"
+        }
+    },
+    
+    "result":
+    {
+        "item": "markets:coin_press",
+        "count": 1
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "variants": {
+        "facing=north": {"model": "nct:fridge_lower"},
+        "facing=east": {"model": "nct:fridge_lower", "y": 90 },
+        "facing=south": {"model": "nct:fridge_lower", "y":180 },
+        "facing=west": {"model": "nct:fridge_lower", "y": 270 }
+        
+    }
+}

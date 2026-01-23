@@ -1,0 +1,9 @@
+{
+    "variants": {
+        "facing=north": {"model": "nct:counter_cabinet"},
+        "facing=east": {"model": "nct:counter_cabinet", "y": 90 },
+        "facing=south": {"model": "nct:counter_cabinet", "y":180 },
+        "facing=west": {"model": "nct:counter_cabinet", "y": 270 }
+        
+    }
+}

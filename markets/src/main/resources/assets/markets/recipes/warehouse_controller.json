@@ -1,0 +1,30 @@
+{
+    "type": "forge:ore_shaped",
+    
+    "pattern":
+    [
+        "RRR",
+        "PPP",
+        "PPP"
+    ],
+    
+    "key":
+    {
+        "R":
+        {
+        	"type": "forge:ore_dict",
+  		    "ore": "planks"
+        },
+		"P":
+        {
+        	"type": "forge:ore_dict",
+  		    "ore": "chest"
+        }
+    },
+    
+    "result":
+    {
+        "item": "markets:warehouse_controller",
+        "count": 1
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "variants": {
+        "facing=north": {"model": "markets:warehouse_controller", "y": 0},
+        "facing=east": {"model": "markets:warehouse_controller", "y": 90 },
+        "facing=south": {"model": "markets:warehouse_controller", "y":180 },
+        "facing=west": {"model": "markets:warehouse_controller", "y": 270 }
+        
+    }
+}

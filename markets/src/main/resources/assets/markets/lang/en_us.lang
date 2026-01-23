@@ -1,0 +1,30 @@
+tile.medicine_cabinet.name=Medicine Cabinet
+tile.sink_cabinet.name=Sink Cabinet
+tile.counter_cabinet.name=Counter Cabinet
+tile.counter_cabinet_corner.name=Counter Corner
+tile.toilet.name=Toilet
+tile.shower_lower.name=Shower
+tile.shower_upper.name=DO NOT PLACE
+tile.fridge_lower.name=Refridgerator
+tile.fridge_upper.name=DO NOT PLACE
+tile.pantry.name=Pantry
+tile.pantry_1.name=Pantry
+tile.wooden_cabinet.name=Dresser
+tile.breaker.name=Breaker
+tile.interior_door.name=White Wooden Door
+tile.locker_lower.name=Lockers
+item.wire.name=Wire
+item.address.name=Address
+command.save.usage=save
+tile.flee_market.name=Flee Market
+tile.warehouse_controller.name=Warehouse Controller
+tile.coin_press.name=Coin Press
+
+tile.printer.name=Money Printer
+item.paper_bill_red.name=Red Note
+item.paper_bill_yellow.name=Yellow Note
+item.paper_bill_green.name=Green Note
+item.die.name=Engraving Die
+item.copper_die.name=Engraving Die
+itemGroup.Markets!=Markets
+

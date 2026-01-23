@@ -1,0 +1,25 @@
+{
+    "type": "forge:ore_shaped",
+    
+    "pattern":
+    [
+        " R ",
+        " R ",
+        "RRR"
+    ],
+    
+    "key":
+    {
+        "R":
+        {
+        	"type": "forge:ore_dict",
+  		    "ore": "ingotCopper"
+        }
+    },
+    
+    "result":
+    {
+        "item": "markets:copper_die",
+        "count": 1
+    }
+}

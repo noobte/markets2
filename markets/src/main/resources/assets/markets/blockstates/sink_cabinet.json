@@ -1,0 +1,9 @@
+{
+    "variants": {
+        "facing=north": {"model": "nct:sink_cabinet"},
+        "facing=east": {"model": "nct:sink_cabinet", "y": 90 },
+        "facing=south": {"model": "nct:sink_cabinet", "y":180 },
+        "facing=west": {"model": "nct:sink_cabinet", "y": 270 }
+        
+    }
+}

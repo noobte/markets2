@@ -1,0 +1,79 @@
+[
+  {
+    "name": "markets:platesAll",
+    "ingredient": [
+      { "type": "forge:ore_dict", "ore": "plateStainlessSteel" },
+      { "type": "forge:ore_dict", "ore": "plateSteel" },
+      { "type": "forge:ore_dict", "ore": "plateBronze" },
+      { "type": "forge:ore_dict", "ore": "plateIron" },
+      { "type": "forge:ore_dict", "ore": "plateCopper" }
+    ]
+  },
+  {
+    "name": "markets:platesSteel",
+    "ingredient": [
+      { "type": "forge:ore_dict", "ore": "plateStainlessSteel" },
+      { "type": "forge:ore_dict", "ore": "plateSteel" },
+      { "type": "forge:ore_dict", "ore": "plateIron" }
+    ]
+  },
+  {
+    "name": "markets:platesSoft",
+    "ingredient": [
+      { "type": "forge:ore_dict", "ore": "plateTin" },
+      { "type": "forge:ore_dict", "ore": "plateAluminum" },
+      { "type": "forge:ore_dict", "ore": "plateCopper" },
+      { "type": "forge:ore_dict", "ore": "plateSteel" },
+      { "type": "forge:ore_dict", "ore": "plateBronze" }
+    ]
+  },
+  {
+    "name": "markets:copperPipe",
+    "ingredient": [
+      { "type": "forge:ore_dict", "ore": "stickCopper" },
+      { "type": "forge:ore_dict", "ore": "pipeCopper" }
+    ]
+  },
+  {
+    "name": "markets:copperIngot",
+    "ingredient": [
+      { "type": "forge:ore_dict", "ore": "ingotCopper" }
+    ]
+  },
+  {
+    "name": "markets:plastics",
+    "ingredient": [
+      { "type": "forge:ore_dict", "ore": "ingotPlastic" },
+      { "type": "forge:ore_dict", "ore": "ingotPolycarbonate" },
+      { "type": "forge:ore_dict", "ore": "ingotPolymer" }
+    ]
+  },
+  {
+    "name": "markets:circuit",
+    "ingredient": [
+      { "item": "hbm:circuit", "data": 10 },
+      { "type": "forge:ore_dict", "ore": "circuitLv" }
+    ]
+  },
+  {
+    "name": "markets:rubbers",
+    "ingredient": [
+      { "type": "forge:ore_dict", "ore": "plateRubber" },
+      { "type": "forge:ore_dict", "ore": "ingotRubber" }
+    ]
+  },
+  {
+    "name": "markets:aluminum",
+    "ingredient": [
+      { "type": "forge:ore_dict", "ore": "plateAluminium" },
+      { "type": "forge:ore_dict", "ore": "plateAluminum" }
+    ]
+  },
+  {
+	"name": "markets:mercury",
+	"ingredient":[
+		{"type": "forge:ore_dict","ore": "nuggetMercury"},
+		{"item": "hbm:nugget_mercury"}
+	]
+  }
+]

@@ -1,0 +1,9 @@
+{
+    "variants": {
+        "facing=north": {"model": "markets:printer"},
+        "facing=east": {"model": "markets:printer", "y": 90 },
+        "facing=south": {"model": "markets:printer", "y":180 },
+        "facing=west": {"model": "markets:printer", "y": 270 }
+        
+    }
+}

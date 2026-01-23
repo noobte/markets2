@@ -1,0 +1,9 @@
+{
+    "variants": {
+        "facing=north": {"model": "nct:medicine_cabinet"},
+        "facing=east": {"model": "nct:medicine_cabinet", "y": 90 },
+        "facing=south": {"model": "nct:medicine_cabinet", "y":180 },
+        "facing=west": {"model": "nct:medicine_cabinet", "y": 270 }
+        
+    }
+}

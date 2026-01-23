@@ -1,0 +1,28 @@
+{
+    "type": "forge:ore_shaped",
+    
+    "pattern":
+    [
+        "RRR",
+        "R R",
+        "RCR"
+    ],
+    
+    "key":
+    {
+        "R":
+        {
+			"item": "#markets:plastics"
+        },
+		"C":
+		{
+			"item": "#markets:circuit"
+		}
+    },
+    
+    "result":
+    {
+        "item": "markets:printer",
+        "count": 1
+    }
+}

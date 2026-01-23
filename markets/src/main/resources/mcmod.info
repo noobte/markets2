@@ -1,0 +1,16 @@
+[
+{
+  "modid": "markets",
+  "name": "Markets!",
+  "description": "Modular player run markets.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["noobte"],
+  "credits": "",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]

@@ -1,0 +1,9 @@
+{
+    "variants": {
+        "facing=north": {"model": "nct:locker_lower"},
+        "facing=east": {"model": "nct:locker_lower", "y": 90 },
+        "facing=south": {"model": "nct:locker_lower", "y":180 },
+        "facing=west": {"model": "nct:locker_lower", "y": 270 }
+        
+    }
+}

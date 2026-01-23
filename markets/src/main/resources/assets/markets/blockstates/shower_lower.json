@@ -1,0 +1,9 @@
+{
+    "variants": {
+        "facing=north": {"model": "nct:shower_lower"},
+        "facing=east": {"model": "nct:shower_lower", "y": 90 },
+        "facing=south": {"model": "nct:shower_lower", "y":180 },
+        "facing=west": {"model": "nct:shower_lower", "y": 270 }
+        
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "variants": {
+        "facing=north": {"model": "nct:pantry_1"},
+        "facing=east": {"model": "nct:pantry_1", "y": 90 },
+        "facing=south": {"model": "nct:pantry_1", "y":180 },
+        "facing=west": {"model": "nct:pantry_1", "y": 270 }
+        
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "variants": {
+        "facing=north": {"model": "markets:flee_market"},
+        "facing=east": {"model": "markets:flee_market", "y": 90 },
+        "facing=south": {"model": "markets:flee_market", "y":180 },
+        "facing=west": {"model": "markets:flee_market", "y": 270 }
+        
+    }
+}

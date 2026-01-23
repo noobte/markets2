@@ -1,0 +1,15 @@
+{
+    "type": "forge:ore_shapeless",
+	"ingredients":[
+        {
+        	"type": "forge:ore_dict",
+  		    "ore": "nuggetIron"
+        }
+    ],
+    
+    "result":
+    {
+        "item": "markets:dull_coin",
+        "count": 1
+    }
+}

@@ -1,0 +1,6 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "markets:items/paper_bill_yellow"
+    }
+}

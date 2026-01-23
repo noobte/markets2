@@ -1,0 +1,19 @@
+{
+    "type": "forge:ore_shapeless",
+	"ingredients":[
+        {
+        	"type": "forge:ore_dict",
+  		    "ore": "paper"
+        },
+		{
+			"type": "forge:ore_dict",
+		    "ore": "dyeBlack"
+		}
+    ],
+    
+    "result":
+    {
+        "item": "markets:address",
+        "count": 1
+    }
+}
