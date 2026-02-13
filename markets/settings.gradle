@@ -1,0 +1,9 @@
+rootProject.name = 'markets'
+include 'MachineLib', 'hpoverhaulv6', 'guards', 'GunsV2', 'FarPlaneTwo', 'tech_tree', 'backpacks'
+project(':MachineLib').projectDir = file('C:/Users/ashto/git/MachineLib/MachineLib')
+project(':GunsV2').projectDir = file('C:/Users/ashto/git/ModularFirearms/GunsV2')
+project(':hpoverhaulv6').projectDir = file('hpoverhaulv6')
+project(':tech_tree').projectDir = file('tech_tree')
+project(':guards').projectDir = file('guards')
+project(':FarPlaneTwo').projectDir = file('C:/Users/ashto/git/FarPlaneTwo')
+project(':backpacks').projectDir = file('C:/Users/ashto/git/backpacks/backpacks')
