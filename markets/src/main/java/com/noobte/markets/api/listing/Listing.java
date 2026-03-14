@@ -4,14 +4,13 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.UUID;
 
+import com.noobte.machinelib.api.item.IItemStack;
+import com.noobte.machinelib.api.json.JClass;
 import com.noobte.markets.Main;
 import com.noobte.markets.api.IAccount;
 import com.noobte.markets.common.market.TradeableItem;
 
 import io.netty.buffer.ByteBuf;
-import net.minecraft.item.ItemStack;
-import net.minecraft.nbt.NBTBase;
-import net.minecraft.nbt.NBTTagCompound;
 import net.minecraftforge.fml.common.network.ByteBufUtils;
 
 public class Listing implements IListing {
@@ -23,22 +22,31 @@ public class Listing implements IListing {
 	UUID id;
 	public int offers;
 	
-	public Listing(ByteBuf buf) {
+	public Listing(JClass c) {
 		this.products = new ArrayList<ITradeable>();
 		this.payments = new ArrayList<ITradeable>();
-		int prods = buf.readInt();
-		int pays = buf.readInt();
-		this.offers = buf.readInt();
+		int prods = c.getInt("prods");
+		int pays = c.getInt("pays");
+		this.offers = c.getInt("offers");
+		
 		for(int i = 0; i < prods;i++) {
-			this.products.add(new TradeableItem(buf));
+			this.products.add(new TradeableItem(c.getJClass("prod_"+i)));
 		}
 		for(int i = 0; i < pays;i++) {
-			this.payments.add(new TradeableItem(buf));
+			this.payments.add(new TradeableItem(c.getJClass("pays_"+i)));
 		}
-		this.id = UUID.fromString(ByteBufUtils.readUTF8String(buf));
-		
-	}
+		this.id = UUID.fromString(c.getString("id"));
 
+		int sid = c.getInt("pay_adr_type");
+		if(sid == 0) {
+			this.paymentAddr = new ChestSeller(c.getJClass("pay_adr"));//.getCompoundTag("pay_adr"));
+		}
+		int pid = c.getInt("prod_adr_type");
+		if(pid == 0) {
+			this.productAddr = new ChestSeller(c.getJClass("prod_adr"));
+		}
+	}
+/*
 	public Listing(NBTTagCompound listingComp) {
 		this.products = new ArrayList<ITradeable>();
 		this.payments = new ArrayList<ITradeable>();
@@ -60,7 +68,7 @@ public class Listing implements IListing {
 		if(pid == 0) {
 			this.productAddr = new ChestSeller(listingComp.getCompoundTag("prod_adr"));
 		}
-	}
+	}*/
 
 	public Listing(int offers, IAccount pay_adr) {
 		this.offers = offers;
@@ -97,7 +105,29 @@ public class Listing implements IListing {
 			pay.toBuffer(buf);
 		ByteBufUtils.writeUTF8String(buf, id.toString());
 	}
+	
 
+	@Override
+	public JClass toJSON() {
+		
+		JClass comp = new JClass();
+		comp.put("prods", products.size());	
+		comp.put("pays", payments.size());	
+		for(int i = 0; i < products.size(); i++) {
+			comp.put("trade_prod"+i, products.get(i).toJSON());
+		}
+		for(int i = 0; i < payments.size(); i++) {
+			comp.put("trade_pay"+i, payments.get(i).toJSON());
+		}
+		comp.put("id", id.toString());
+		comp.put("offers", offers);
+		comp.put("pay_adr_type", 0);
+		comp.put("pay_adr", paymentAddr.toJSON());
+		comp.put("prod_adr_type", 0);
+		comp.put("prod_adr", productAddr.toJSON());
+		return comp;
+	}
+	/*
 	@Override
 	public NBTTagCompound toNBT() {
 		
@@ -117,14 +147,14 @@ public class Listing implements IListing {
 		comp.setInteger("prod_adr_type", 0);
 		comp.setTag("prod_adr", productAddr.toNBT());
 		return comp;
-	}
+	}*/
 
-	public Listing addProd(ItemStack itemStack, int count) {
+	public Listing addProd(IItemStack itemStack, int count) {
 		this.products.add(new TradeableItem(itemStack, count));
 		return this;
 	}
 
-	public Listing addPays(ItemStack itemStack, int  count) {
+	public Listing addPays(IItemStack itemStack, int  count) {
 		this.payments.add(new TradeableItem(itemStack, count));
 		return this;
 	}

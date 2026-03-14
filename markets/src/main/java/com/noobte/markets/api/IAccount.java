@@ -2,22 +2,22 @@ package com.noobte.markets.api;
 
 import java.util.List;
 
+import com.noobte.machinelib.api.IWorld;
+import com.noobte.machinelib.api.json.JClass;
 import com.noobte.markets.api.listing.ITradeable;
 
-import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.util.math.BlockPos;
-import net.minecraft.world.World;
 
 public interface IAccount {
 	
-	boolean valid(World world);
+	boolean valid(IWorld world);
 	
-	boolean take(World world, int count, List<ITradeable> items, boolean simulate);
-	boolean give(World world, int count, List<ITradeable> items, boolean simulate);
+	boolean take(IWorld world, int count, List<ITradeable> items, boolean simulate);
+	boolean give(IWorld world, int count, List<ITradeable> items, boolean simulate);
 	
-	NBTTagCompound toNBT();
+	JClass toJSON();
 
 	int getDistance(BlockPos pos);
 
-	String getLabel(World world);
+	String getLabel(IWorld world);
 }

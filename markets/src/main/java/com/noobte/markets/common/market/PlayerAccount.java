@@ -3,41 +3,40 @@ package com.noobte.markets.common.market;
 import java.util.ArrayList;
 import java.util.List;
 
-import com.noobte.machinelib.ArrayUtils;
+import com.noobte.machinelib.api.IWorld;
+import com.noobte.machinelib.api.item.IItemStack;
+import com.noobte.machinelib.api.player.IPlayer;
+import com.noobte.machinelib.common.ArrayUtils;
 import com.noobte.markets.api.IAccount;
 import com.noobte.markets.api.listing.ITradeable;
 
-import net.minecraft.entity.player.EntityPlayer;
-import net.minecraft.entity.player.EntityPlayerMP;
-import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.util.math.BlockPos;
-import net.minecraft.world.World;
 
 public class PlayerAccount implements IAccount {
 
-	private final EntityPlayer pl;
+	private final IPlayer<?> pl;
 	
-	public PlayerAccount(EntityPlayerMP player) {
+	public PlayerAccount(IPlayer<?> player) {
 		this.pl = player;		
 	}
 
 	@Override
-	public boolean valid(World world) {
+	public boolean valid(IWorld world) {
 		return pl != null;
 	}
 
 	@Override
-	public boolean take(World world,int count, List<ITradeable> items, boolean simulate) {
-		List<ItemStack> stacks = pl.inventory.mainInventory;
+	public boolean take(IWorld world,int count, List<ITradeable> items, boolean simulate) {
+		List<IItemStack> stacks = pl.getMainInventory();
 		if(simulate) {
-			stacks = ArrayUtils.deepCopyI(pl.inventory.mainInventory, new ArrayList<ItemStack>());
+			stacks = ArrayUtils.deepCopyI(stacks, new ArrayList<IItemStack>());
 		}
 
 		List<ITradeable> tradeables = ITradeable.copyMult(items, count);
 
 		for(ITradeable tr : tradeables) {
-			for(ItemStack s : stacks) {
+			for(IItemStack s : stacks) {
 				if(tr.matches(s)) {
 					int tx = Math.min(tr.getCount(), s.getCount());
 					tr.setCount(tr.getCount() - tx);
@@ -53,7 +52,7 @@ public class PlayerAccount implements IAccount {
 	}
 
 	@Override
-	public boolean give(World world,int count, List<ITradeable> items, boolean simulate) {
+	public boolean give(IWorld world,int count, List<ITradeable> items, boolean simulate) {
 		
 		if(!simulate) {
 			for(int i = 0; i < count; i++) {
@@ -77,7 +76,7 @@ public class PlayerAccount implements IAccount {
 	}
 
 	@Override
-	public String getLabel(World w) {
+	public String getLabel(IWorld w) {
 		return pl.getName();
 	}
 

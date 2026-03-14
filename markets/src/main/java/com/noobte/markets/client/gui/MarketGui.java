@@ -9,11 +9,12 @@ import javax.vecmath.Vector2f;
 
 import org.lwjgl.input.Mouse;
 
+import com.noobte.machinelib.api.item.IItemStack;
+import com.noobte.machinelib.client.gui.GuiButtonWrapper;
 import com.noobte.machinelib.client.gui.GuiComponent;
-import com.noobte.machinelib.client.gui.MachineGuiWrapper;
 import com.noobte.machinelib.client.gui.IGuiComponent;
 import com.noobte.machinelib.client.gui.ItemDropDown;
-import com.noobte.machinelib.client.gui.GuiButtonWrapper;
+import com.noobte.machinelib.client.gui.MachineGuiWrapper;
 import com.noobte.machinelib.client.gui.TextFieldComponent;
 import com.noobte.machinelib.common.block.MachineTileEntity;
 import com.noobte.markets.Main;
@@ -149,7 +150,7 @@ public class MarketGui extends MachineGuiWrapper{
 					post = null;
 				}else if(button.id == 7) {
 					if(drop != null) {
-						ItemStack s1 = drop.stack.copy();
+						IItemStack s1 = drop.stack.copy();
 						s1.setCount(1);
 						filter.item = s1;
 						list.list.clear();
@@ -158,7 +159,7 @@ public class MarketGui extends MachineGuiWrapper{
 					}
 				}else if(button.id == 8) {
 					if(drop != null) {
-						ItemStack s1 = drop.stack.copy();
+						IItemStack s1 = drop.stack.copy();
 						s1.setCount(1);
 						filter.currency = s1;
 						list.list.clear();

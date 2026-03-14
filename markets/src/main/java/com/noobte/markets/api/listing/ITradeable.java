@@ -3,17 +3,18 @@ package com.noobte.markets.api.listing;
 import java.util.ArrayList;
 import java.util.List;
 
+import com.noobte.machinelib.api.item.IItemStack;
+import com.noobte.machinelib.api.json.JClass;
+import com.noobte.machinelib.api.player.IPlayer;
+
 import io.netty.buffer.ByteBuf;
-import net.minecraft.entity.player.EntityPlayer;
-import net.minecraft.item.ItemStack;
-import net.minecraft.nbt.NBTBase;
 
 public interface ITradeable {
 	
 	String getLabel();
 	
-	boolean consume(EntityPlayer player, boolean simulate);
-	boolean give(EntityPlayer player, boolean simulate);
+	boolean consume(IPlayer player, boolean simulate);
+	boolean give(IPlayer player, boolean simulate);
 	
 	int getCount();
 
@@ -29,11 +30,11 @@ public interface ITradeable {
 
 	void setCount(int i);
 
-	boolean matches(ItemStack s);
+	boolean matches(IItemStack s);
 
 	void toBuffer(ByteBuf buf);
 
-	NBTBase toNBT();
+	JClass toJSON();
 
 	static List<ITradeable> copyMult(List<ITradeable> items, int count) {
 		ArrayList<ITradeable> l1 = new ArrayList<ITradeable>();

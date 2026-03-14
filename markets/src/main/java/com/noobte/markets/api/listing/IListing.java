@@ -3,11 +3,10 @@ package com.noobte.markets.api.listing;
 import java.util.List;
 import java.util.UUID;
 
+import com.noobte.machinelib.api.json.JClass;
 import com.noobte.markets.api.IAccount;
 
 import io.netty.buffer.ByteBuf;
-import net.minecraft.nbt.NBTBase;
-import net.minecraft.nbt.NBTTagCompound;
 
 public interface IListing extends Comparable<IListing>{
 	
@@ -20,7 +19,7 @@ public interface IListing extends Comparable<IListing>{
 	
 	void toBuffer(ByteBuf buf);
 
-	NBTTagCompound toNBT();
+	JClass toJSON();
 
 	String getLabel();
 

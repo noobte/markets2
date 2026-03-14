@@ -1,14 +1,13 @@
 package com.noobte.markets.client.gui;
 
+import com.noobte.machinelib.api.item.IItemStack;
 import com.noobte.machinelib.client.gui.GuiItem;
 import com.noobte.machinelib.client.gui.IGuiScreen;
 import com.noobte.machinelib.client.gui.ItemDropDown;
 
-import net.minecraft.item.ItemStack;
-
 public class SearchableItem extends GuiItem {
 
-	public SearchableItem(IGuiScreen parent, ItemStack stack, int count, int x, int y, int sx, int sy) {
+	public SearchableItem(IGuiScreen parent, IItemStack stack, int count, int x, int y, int sx, int sy) {
 		super(parent, stack, count, x, y, sx, sy);
 	}
 	

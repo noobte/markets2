@@ -4,7 +4,7 @@ import com.noobte.machinelib.common.machine.BasicMachine;
 import com.noobte.machinelib.common.recipe.MachineRecipeHandler;
 import com.noobte.markets.Main;
 import com.noobte.markets.common.blocks.MarketBlock;
-import com.noobte.markets.common.blocks.MarketTileEntity;
+import com.noobte.markets.common.blocks.MarketTE;
 
 import net.minecraft.block.Block;
 import net.minecraft.block.SoundType;
@@ -18,7 +18,7 @@ public class MarketMachine extends BasicMachine{
 
 	public MarketMachine(String name, String realname, AxisAlignedBB bb,
 			ResourceLocation bg) {
-		super(Main.MODID,name, realname, Material.WOOD, SoundType.WOOD, Main.tab, bb, new MachineRecipeHandler(), bg, MarketTileEntity.class);
+		super(Main.MODID,name, realname, Material.WOOD, SoundType.WOOD, Main.tab, bb, new MachineRecipeHandler(), bg, MarketTE.class);
 	}
 
 
